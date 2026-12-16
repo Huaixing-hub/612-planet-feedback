@@ -1,0 +1,20 @@
+name: 功能或体验建议
+description: 提出场馆、角色、交互或其他体验建议
+title: "[建议] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 这里是公开讨论区。请省略个人信息，勿上传未经授权的影音或图片。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你希望在哪个场景解决什么问题？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 你希望怎样操作，看到什么结果？
+    validations:
+      required: true

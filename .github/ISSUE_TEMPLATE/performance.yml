@@ -1,0 +1,28 @@
+name: 画面、流畅度与设备兼容性
+description: 画面异常、卡顿、发热、黑屏或舞台还原偏差
+title: "[画面与性能] "
+labels: [performance]
+body:
+  - type: markdown
+    attributes:
+      value: 此处公开可见。如有截图，请先裁掉账号信息、通知和聊天内容。
+  - type: input
+    id: environment
+    attributes:
+      label: 平台、版本、设备和系统
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 在什么场景下出现
+      description: 写下座位、视角、时刻和复现步骤，可补充图像设置、HDR 状态和帧率上限。
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 实际看到的现象
+      description: 请区分设置的帧率上限和实际测到的数值。没有测量数据也可以提交。
+    validations:
+      required: true

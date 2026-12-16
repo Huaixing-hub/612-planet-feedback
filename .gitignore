@@ -1,0 +1,10 @@
+.DS_Store
+*.apk
+*.dmg
+*.zip
+*.log
+.env*
+*.key
+*.pem
+*.jks
+*.keystore

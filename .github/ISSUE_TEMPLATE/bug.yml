@@ -1,0 +1,36 @@
+name: 安装、启动或功能故障
+description: 无法安装、无法进入场馆、闪退或操作异常
+title: "[故障] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 本帖公开。不要上传账号、验证码、完整日志或未打码截图。账号隐私和安全问题请私下联系维护者。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 使用平台
+      options: [Mac 原生版, Android 原生版, 网页版]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 客户端版本、设备型号和系统版本
+      placeholder: 例如 Android 0.1.1-dev，手机型号，Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现
+      description: 从哪一步开始？每次都出现吗？安装问题请说明首次安装还是覆盖升级。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期和实际结果
+      description: 如有报错，只填写已隐藏个人信息的提示文字。
+    validations:
+      required: true
